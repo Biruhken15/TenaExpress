@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+/*
+ * TenaExpress brand palette (Tailwind v4 CSS-first theme).
+ *
+ * Habesha Green  #00A86B  — primary brand hero (health, renewal, safety)
+ * Trust Blue     #1E40AF  — actions: buttons, links, primary text
+ * Adey Gold      #F59E0B  — accent, highlights, pending/alert states
+ * Clinical White #F8FAFC  — page background (== slate-50)
+ * Ink Obsidian   #0F172A  — text, nav, headers (== slate-900)
+ *
+ * Utilities generated: bg-brand-*, text-brand-*, ring-brand-*, border-brand-*,
+ * bg-trust-*, text-trust-*, bg-gold-*, text-gold-*, ring-gold-*, etc.
+ */
+@theme {
+  /* Habesha Green — brand hero */
+  --color-brand-50: #e6f6ef;
+  --color-brand-100: #c2ebd9;
+  --color-brand-200: #8fd9bc;
+  --color-brand-300: #5cc79f;
+  --color-brand-400: #26b57f;
+  --color-brand-500: #00a86b;
+  --color-brand-600: #00915c;
+  --color-brand-700: #007a4d;
+  --color-brand-800: #00633e;
+  --color-brand-900: #004a2e;
+
+  /* Trust Blue — actions, buttons, primary text */
+  --color-trust-50: #eef2ff;
+  --color-trust-100: #e0e7ff;
+  --color-trust-200: #c7d2fe;
+  --color-trust-300: #a5b0ee;
+  --color-trust-400: #6b7fd7;
+  --color-trust-500: #3b55c4;
+  --color-trust-600: #2a48b8;
+  --color-trust-700: #1e40af;
+  --color-trust-800: #1a3796;
+  --color-trust-900: #152b75;
+
+  /* Adey Gold — accent, highlights, alerts */
+  --color-gold-50: #fffbeb;
+  --color-gold-100: #fef3c7;
+  --color-gold-200: #fde68a;
+  --color-gold-300: #fcd34d;
+  --color-gold-400: #fbbf24;
+  --color-gold-500: #f59e0b;
+  --color-gold-600: #d97706;
+  --color-gold-700: #b45309;
+  --color-gold-800: #92400e;
+  --color-gold-900: #78350f;
+}
+
+/*
+ * Font stack: Tailwind's default UI stack extended with Ethiopic families so
+ * Amharic (አማርኛ) mandatory messages render cleanly on every platform.
+ */
+body {
+  font-family:
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial,
+    "Noto Sans Ethiopic",
+    "Nyala",
+    "Abyssinica SIL",
+    sans-serif;
+}
+
